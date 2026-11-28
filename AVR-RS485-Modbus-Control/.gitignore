@@ -1,0 +1,23 @@
+# CodeVisionAVR / IDE-generated artifacts
+*.c~
+*.cw~
+*.cwp
+*.cbi
+*.cci
+*.cof
+*.obj
+*.o
+*.a
+*.rom
+*.lst
+*.map
+*.sym*
+*.str1
+*.fct
+*.al
+*.ol
+*.workspace
+Project Backups/
+**/Debug/List/
+**/Release/
+# Keep supplied Debug/Exe/*.hex images for Proteus.
